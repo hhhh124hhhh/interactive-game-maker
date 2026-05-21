@@ -314,7 +314,7 @@ description: 互动影游制作技能，基于扣子编程（Coze Coding）全�
 
 4个结局 · 35+ 场景 · QTE战斗 · 沉浸式叙事
 
-🎮 完整版体验：https://你的扣子链接
+🎮 完整版体验：https://68nbyy58pb.coze.site
 
 （建议横屏全屏体验，带上耳机）
 ```
